@@ -1241,6 +1241,8 @@
   "site.nav.aria": "Principal",
   "site.nav.downloads": "Downloads",
   "site.nav.web": "Versão web",
+  "streams.addonFilter.all": "Todos",
+  "streams.addonFilter.label": "Filtrar fontes por addon",
   "streams.addonStream": "Addon Stream",
   "streams.closeAria": "Fechar fontes de reprodução",
   "streams.closeTitle": "Fechar (Esc)",
