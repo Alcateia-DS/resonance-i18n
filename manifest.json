@@ -7,8 +7,8 @@
   ],
   "files": {
     "locales/pt-BR.json": {
-      "keys": 1417,
-      "sha256": "2a12169e8c870cfad0a870953603a51f6913b9e07bcace6808b438fa5734f33d"
+      "keys": 1430,
+      "sha256": "217bf268ff9b109144caf2a22c0d8cef15c704f13db46a42dc613b2ec6a88349"
     },
     "native/android/pt-BR.json": {
       "keys": 60,
