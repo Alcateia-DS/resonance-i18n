@@ -53,6 +53,8 @@
   "native.player.startFailed": "Não foi possível iniciar o player. Tente de novo; se continuar, feche e abra o Resonance.",
   "native.player.unavailable": "Não foi possível iniciar o player: falta um componente de vídeo do Resonance. Reinstale o aplicativo.",
   "native.player.volume": "Volume",
+  "native.update.packageReady": "O pacote está pronto. Ele abre na loja de aplicativos do sistema, que termina a instalação. No Steam Deck, faça isso no Modo Desktop.",
+  "native.update.snapReady": "O pacote está pronto. Feche o Resonance e rode no terminal: sudo snap install --dangerous --classic \"{path}\"",
   "native.view.fullscreen": "Tela Cheia",
   "native.view.resetZoom": "Zoom Padrão",
   "native.view.zoomIn": "Aumentar Zoom",

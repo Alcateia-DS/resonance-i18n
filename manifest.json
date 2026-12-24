@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.23",
+  "version": "2026.12.24",
   "baseLocale": "pt-BR",
   "locales": [
     "pt-BR"
@@ -15,8 +15,8 @@
       "sha256": "526e9e45bc138cc16129f15d64d9ff92bd36efab711057db51d3e615d8cb9735"
     },
     "native/rust/pt-BR.json": {
-      "keys": 63,
-      "sha256": "eacf287c7a621ac2326dad570b60584c38d5c714365ef70c7c703f67084645bd"
+      "keys": 65,
+      "sha256": "c048607a309e1ad2a5ef0eb0fbe4869512b1324dde5e542417686332c4346061"
     },
     "native/switch/pt-BR.json": {
       "keys": 78,
