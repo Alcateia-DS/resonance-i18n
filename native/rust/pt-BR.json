@@ -50,6 +50,7 @@
   "native.player.noGraphics": "Não foi possível iniciar o player: este computador não consegue desenhar o vídeo (falta o OpenGL). Atualize o driver da placa de vídeo.",
   "native.player.pipBack": "Voltar à janela principal (Esc)",
   "native.player.restart": "Reiniciar (00:00)",
+  "native.player.startFailed": "Não foi possível iniciar o player. Tente de novo; se continuar, feche e abra o Resonance.",
   "native.player.unavailable": "Não foi possível iniciar o player: falta um componente de vídeo do Resonance. Reinstale o aplicativo.",
   "native.player.volume": "Volume",
   "native.view.fullscreen": "Tela Cheia",

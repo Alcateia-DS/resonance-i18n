@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "version": "2026.11.21",
+  "version": "2026.12.23",
   "baseLocale": "pt-BR",
   "locales": [
     "pt-BR"
   ],
   "files": {
     "locales/pt-BR.json": {
-      "keys": 1479,
-      "sha256": "a969d18d41a14af7296c39ec4169de7f486bae5a4dc1ef5eb1a34db18c083ad5"
+      "keys": 1491,
+      "sha256": "095d5775942ab258ff4329f14eb52d38a7218570cc0da490b6a2bbde700f67f8"
     },
     "native/android/pt-BR.json": {
       "keys": 60,
       "sha256": "526e9e45bc138cc16129f15d64d9ff92bd36efab711057db51d3e615d8cb9735"
     },
     "native/rust/pt-BR.json": {
-      "keys": 62,
-      "sha256": "a0f49d3e9e9b2062853f312db70775d24401f40a2dfacea1dac17fe6e8b1a743"
+      "keys": 63,
+      "sha256": "eacf287c7a621ac2326dad570b60584c38d5c714365ef70c7c703f67084645bd"
     },
     "native/switch/pt-BR.json": {
       "keys": 78,
